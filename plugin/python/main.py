@@ -6,6 +6,8 @@ import logging
 
 from contract import start_plugin, default_config
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
